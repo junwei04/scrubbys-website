@@ -198,7 +198,7 @@ if ('serviceWorker' in navigator) {
       if (postal) lines.push('Postal Code / Area: ' + postal);
 
       const text = encodeURIComponent(lines.join('\n'));
-      window.open('https://wa.me/6590716978?text=' + text, '_blank', 'noopener');
+      window.open('https://wa.me/6584911894?text=' + text, '_blank', 'noopener');
       quoteModal.classList.remove('open');
       form.reset();
       if (servicesBlock) { servicesBlock.classList.remove('is-disabled'); servicesLabel.classList.remove('is-disabled'); }
